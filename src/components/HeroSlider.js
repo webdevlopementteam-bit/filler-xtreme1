@@ -33,9 +33,9 @@ export default function HeroSlider() {
 
   return (
     <section className="hero" aria-roledescription="carousel" aria-label="Featured" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
-      <video className="hero-video" poster="/video-poster.webp" autoPlay muted loop playsInline preload="auto" aria-hidden="true">
-        <source src="/video.webm" type="video/webm" />
-        <source src="/video.mp4" type="video/mp4" />
+      <video className="hero-video" poster="/hero-poster.webp" autoPlay muted loop playsInline preload="auto" aria-hidden="true">
+        <source src="/hero.webm" type="video/webm" />
+        <source src="/hero.mp4" type="video/mp4" />
       </video>
       <div className="hero-overlay" />
       {slides.map((s, n) => (
